@@ -1,0 +1,5 @@
+{
+  "name": "ScamDunk rewrite gemini 3",
+  "description": "A financial risk analysis tool that highlights scam-like red flags in US stock pitches using deterministic scoring and AI narrative generation.",
+  "requestFramePermissions": []
+}
